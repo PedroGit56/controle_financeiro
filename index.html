@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Projeto Financeiro</title>
+</head>
+<body>
+
+    <header>
+        <h2>Controle Financeiro</h2>
+    </header>
+
+    <div class="container">
+
+        <div class="campo-saldo">
+            <h3>Saldo Atual: R$ <span id="saldo">0</span></h3>
+
+        </div>
+
+        <div class="form">
+            <h2>Cadastrar nova transação</h2>
+
+            <input type="text" id="descricao" placeholder="Descrição">
+            <input type="number" id="valor" placeholder="Valor">
+
+            <select id="tipo">
+                <option value="">Selecione</option>
+                <option value="entrada">Entrada</option>
+                <option value="saida">Saída</option>
+            </select>
+
+            <input type="date" id="data">
+            <button id="add">Adicionar</button>
+        </div>
+
+        <div class="bloco-transacoes">
+            <h2>Lista de Transações</h2>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
